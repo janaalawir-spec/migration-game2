@@ -1,0 +1,132 @@
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #eef1ff);
+  direction: rtl;
+}
+
+/* الحاوية */
+.container {
+  width: 75%;
+  margin: auto;
+  padding: 30px;
+}
+
+/* العنوان */
+h1 {
+  text-align: center;
+  color: #2b2d42;
+}
+
+/* المقدمة */
+.intro {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+/* كرت اللعبة */
+.card {
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  text-align: center;
+  border-top: 5px solid #6c63ff;
+}
+
+/* التايمر */
+.timer-box {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #ff6b6b;
+  font-weight: bold;
+}
+
+/* شريط التقدم */
+.progress {
+  width: 100%;
+  background: #e9ecff;
+  border-radius: 10px;
+  height: 12px;
+  margin: 15px 0;
+}
+
+#progressBar {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #6c63ff, #4dd0e1);
+  border-radius: 10px;
+  transition: width 0.4s;
+}
+
+/* الأزرار */
+.choices button {
+  padding: 12px 26px;
+  margin: 10px;
+  border: none;
+  border-radius: 12px;
+  background: #6c63ff;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.choices button:hover {
+  background: #554eea;
+  transform: scale(1.05);
+}
+
+/* زر البدء */
+#startBtn {
+  display: block;
+  margin: 30px auto;
+  padding: 14px 38px;
+  font-size: 18px;
+  background: #4dd0e1;
+  color: #1f2933;
+  border: none;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#startBtn:hover {
+  background: #3bc0d4;
+}
+
+/* التغذية الراجعة */
+#feedback {
+  font-size: 18px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+/* النتيجة */
+.result {
+  margin-top: 35px;
+  font-size: 20px;
+  text-align: center;
+  color: #2b2d42;
+  background: #f3f5ff;
+  padding: 25px;
+  border-radius: 16px;
+  white-space: pre-line;
+}
+
+/* QR */
+.qr {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.qr p {
+  color: #555;
+}
+
+.qr img {
+  width: 150px;
+  margin-top: 10px;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.12);
+}

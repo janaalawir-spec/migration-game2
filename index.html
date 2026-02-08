@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>تحدي الهجرة – 30 ثانية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>🌍 تحدي الهجرة – 30 ثانية</h1>
+
+    <p class="intro">
+      لعبة تفاعلية قصيرة تهدف إلى توعية الزائر بتأثير الهجرة على
+      <strong>الهوية الثقافية</strong> و<strong>الاقتصاد</strong>
+      من خلال قرارات سريعة.
+    </p>
+
+    <div class="card">
+      <div class="timer-box">
+        ⏱️ الوقت المتبقي: <span id="timer">30</span> ثانية
+      </div>
+
+      <div class="progress">
+        <div id="progressBar"></div>
+      </div>
+
+      <h3 id="question">اضغطي ابدأ للبدء</h3>
+
+      <div class="choices">
+        <button onclick="checkAnswer(0)">ثقافي</button>
+        <button onclick="checkAnswer(1)">اقتصادي</button>
+        <button onclick="checkAnswer(2)">الاثنان معًا</button>
+      </div>
+
+      <p id="feedback"></p>
+    </div>
+
+    <button id="startBtn" onclick="startGame()">ابدأ التحدي</button>
+
+    <div id="result" class="result"></div>
+
+    <div class="qr">
+      <p>📱 امسح QR Code لتجربة اللعبة</p>
+      <img src="qr.png" alt="QR Code">
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
